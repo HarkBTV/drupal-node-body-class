@@ -1,0 +1,18 @@
+{
+  "name": "hark/node_body_class",
+  "description": "Drupal Node Body Class",
+  "type": "drupal-custom-module",
+  "license": "proprietary",
+  "homepage": "https://www.hark.bz",
+  "authors": [
+    {
+      "name": "Chris Egner",
+      "email": "chris@hark.bz",
+      "homepage": "https://www.hark.bz",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "drupal/core": "^9 || ^10"
+  }
+}
