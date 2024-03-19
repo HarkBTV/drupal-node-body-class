@@ -51,7 +51,7 @@ function node_body_class_preprocess_html(&$variables) {
   $node = \Drupal::routeMatch()->getParameter('node');
   if ($node && !is_string($node)) {
     $classes = $node->get('node_body_class')->getValue();
-    if (!empty($classes)) {
+    if (!empty($classes) && isset($classes['0']['value'])) {
       $variables['attributes']['class'][] = $classes['0']['value'];
     }
   }
