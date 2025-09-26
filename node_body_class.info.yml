@@ -1,4 +1,4 @@
 type: module
 name : Node Body Class
 description : 'Adds body classes specific to node.'
-core_version_requirement: ^9 || ^10
+core_version_requirement: ^10 || ^11
